@@ -1,0 +1,6 @@
+{
+  "name": "JDStore Showcase",
+  "description": "Premium modern landing page showcase for JDStore, the leading electronics and home appliances showroom in Kundapura, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
